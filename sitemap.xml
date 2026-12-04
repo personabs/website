@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://personabs.co.uk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://personabs.co.uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://personabs.co.uk/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://personabs.co.uk/uk/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://personabs.co.uk/lt/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://personabs.co.uk/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://personabs.co.uk/"/>
+  </url>
+  <url>
+    <loc>https://personabs.co.uk/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://personabs.co.uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://personabs.co.uk/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://personabs.co.uk/uk/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://personabs.co.uk/lt/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://personabs.co.uk/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://personabs.co.uk/"/>
+  </url>
+  <url>
+    <loc>https://personabs.co.uk/uk/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://personabs.co.uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://personabs.co.uk/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://personabs.co.uk/uk/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://personabs.co.uk/lt/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://personabs.co.uk/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://personabs.co.uk/"/>
+  </url>
+  <url>
+    <loc>https://personabs.co.uk/lt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://personabs.co.uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://personabs.co.uk/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://personabs.co.uk/uk/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://personabs.co.uk/lt/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://personabs.co.uk/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://personabs.co.uk/"/>
+  </url>
+  <url>
+    <loc>https://personabs.co.uk/ro/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://personabs.co.uk/"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://personabs.co.uk/ru/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://personabs.co.uk/uk/"/>
+    <xhtml:link rel="alternate" hreflang="lt" href="https://personabs.co.uk/lt/"/>
+    <xhtml:link rel="alternate" hreflang="ro" href="https://personabs.co.uk/ro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://personabs.co.uk/"/>
+  </url>
+</urlset>
