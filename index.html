@@ -161,6 +161,18 @@
     section{padding:52px 0}
   }
 
+  a.brand:hover{text-decoration:none}
+  .more{display:inline-block;margin-top:12px;font-weight:600;font-size:15px}
+  .back{display:inline-block;margin-bottom:18px;font-size:15px;font-weight:600}
+  ul.list{list-style:none;margin:0;padding:0}
+  ul.list li{padding:10px 0 10px 26px;border-top:1px solid var(--line);position:relative;color:var(--text)}
+  ul.list li:first-child{border-top:0}
+  ul.list li::before{content:"";position:absolute;left:4px;top:19px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+  .ctaband{background:var(--ink);color:#fff;border-radius:14px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .ctaband p{font-size:19px;max-width:620px}
+  .ctaband .btn.primary{background:#fff;color:var(--ink)}
+
   .langs a{border:1px solid var(--line);background:#fff;color:var(--muted);font-size:13px;font-weight:600;padding:6px 10px;border-radius:6px}
   .langs a:hover{text-decoration:none;border-color:var(--ink)}
   .langs a[aria-current="page"]{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -170,7 +182,7 @@
 
 <header>
   <div class="wrap bar">
-    <div class="brand">Persona <span>Business Solutions</span> Ltd</div>
+    <a class="brand" href="index.html">Persona <span>Business Solutions</span> Ltd</a>
     <nav class="langs" aria-label="Language">
       <a href="index.html" hreflang="en" lang="en" aria-current="page">EN</a>
       <a href="ru/index.html" hreflang="ru" lang="ru">RU</a>
@@ -198,11 +210,11 @@
       <p class="lead">Everything a sole trader or limited company needs to stay compliant in the UK.</p>
       <div class="grid">
         <div class="card"><h3>Bookkeeping</h3><p>Bank transactions, sales and purchase invoices recorded and reconciled, so your figures are always up to date.</p></div>
-        <div class="card"><h3>VAT</h3><p>VAT registration and quarterly VAT returns under Making Tax Digital, including construction (CIS and domestic reverse charge).</p></div>
+        <div class="card"><h3>VAT</h3><p>VAT registration and quarterly VAT returns under Making Tax Digital, including construction (CIS and domestic reverse charge).</p><a class="more" href="vat/index.html">Learn more →</a></div>
         <div class="card"><h3>Payroll</h3><p>Monthly payroll, payslips and RTI submissions (FPS and EPS) to HMRC, with clear instructions on what to pay staff and HMRC.</p></div>
         <div class="card"><h3>Year-end accounts and Corporation Tax</h3><p>Annual accounts for Companies House and Corporation Tax returns (CT600) for limited companies.</p></div>
-        <div class="card"><h3>Self Assessment and MTD for Income Tax</h3><p>Personal tax returns for sole traders (self-employed), company directors and landlords, plus the quarterly updates to HMRC required under Making Tax Digital for Income Tax from April 2026.</p></div>
-        <div class="card"><h3>CIS — Construction Industry Scheme</h3><p>CIS registration, subcontractor verification, monthly CIS returns and deduction statements, and reclaiming CIS deductions suffered.</p></div>
+        <div class="card"><h3>Self Assessment and MTD for Income Tax</h3><p>Personal tax returns for sole traders (self-employed), company directors and landlords, plus the quarterly updates to HMRC required under Making Tax Digital for Income Tax from April 2026.</p><a class="more" href="mtd/index.html">Learn more →</a></div>
+        <div class="card"><h3>CIS — Construction Industry Scheme</h3><p>CIS registration, subcontractor verification, monthly CIS returns and deduction statements, and reclaiming CIS deductions suffered.</p><a class="more" href="cis/index.html">Learn more →</a></div>
       </div>
     </div>
   </section>
