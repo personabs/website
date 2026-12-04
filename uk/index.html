@@ -161,6 +161,18 @@
     section{padding:52px 0}
   }
 
+  a.brand:hover{text-decoration:none}
+  .more{display:inline-block;margin-top:12px;font-weight:600;font-size:15px}
+  .back{display:inline-block;margin-bottom:18px;font-size:15px;font-weight:600}
+  ul.list{list-style:none;margin:0;padding:0}
+  ul.list li{padding:10px 0 10px 26px;border-top:1px solid var(--line);position:relative;color:var(--text)}
+  ul.list li:first-child{border-top:0}
+  ul.list li::before{content:"";position:absolute;left:4px;top:19px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+  .ctaband{background:var(--ink);color:#fff;border-radius:14px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .ctaband p{font-size:19px;max-width:620px}
+  .ctaband .btn.primary{background:#fff;color:var(--ink)}
+
   .langs a{border:1px solid var(--line);background:#fff;color:var(--muted);font-size:13px;font-weight:600;padding:6px 10px;border-radius:6px}
   .langs a:hover{text-decoration:none;border-color:var(--ink)}
   .langs a[aria-current="page"]{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -170,11 +182,11 @@
 
 <header>
   <div class="wrap bar">
-    <div class="brand">Persona <span>Business Solutions</span> Ltd</div>
+    <a class="brand" href="index.html">Persona <span>Business Solutions</span> Ltd</a>
     <nav class="langs" aria-label="Language">
       <a href="../index.html" hreflang="en" lang="en">EN</a>
       <a href="../ru/index.html" hreflang="ru" lang="ru">RU</a>
-      <a href="../uk/index.html" hreflang="uk" lang="uk" aria-current="page">UA</a>
+      <a href="index.html" hreflang="uk" lang="uk" aria-current="page">UA</a>
       <a href="../lt/index.html" hreflang="lt" lang="lt">LT</a>
       <a href="../ro/index.html" hreflang="ro" lang="ro">RO</a>
     </nav>
@@ -198,11 +210,11 @@
       <p class="lead">Усе, що потрібно самозайнятому або компанії Ltd, щоб працювати у Великій Британії без проблем із податковою.</p>
       <div class="grid">
         <div class="card"><h3>Бухгалтерський облік</h3><p>Облік банківських операцій, вхідних і вихідних рахунків та звірка — ваші цифри завжди в порядку.</p></div>
-        <div class="card"><h3>VAT (ПДВ)</h3><p>Реєстрація платника VAT і квартальні декларації за Making Tax Digital, включно з будівництвом (CIS і reverse charge).</p></div>
+        <div class="card"><h3>VAT (ПДВ)</h3><p>Реєстрація платника VAT і квартальні декларації за Making Tax Digital, включно з будівництвом (CIS і reverse charge).</p><a class="more" href="vat/index.html">Детальніше →</a></div>
         <div class="card"><h3>Зарплата (payroll)</h3><p>Щомісячний розрахунок зарплати, розрахункові листи та звіти RTI (FPS і EPS) до HMRC — з зрозумілою інструкцією, скільки сплатити працівникам і до HMRC.</p></div>
         <div class="card"><h3>Річна звітність і Corporation Tax</h3><p>Річні звіти для Companies House та декларації з податку на прибуток (CT600) для компаній Ltd.</p></div>
-        <div class="card"><h3>Self Assessment і MTD for Income Tax</h3><p>Особисті податкові декларації для самозайнятих (self-employed), директорів компаній та орендодавців, а також квартальні звіти до HMRC за Making Tax Digital for Income Tax, обов’язкові з квітня 2026 року.</p></div>
-        <div class="card"><h3>CIS — схема для будівельної галузі</h3><p>Реєстрація в CIS, перевірка субпідрядників (verification), щомісячні звіти CIS і довідки про утримання, повернення утриманого CIS.</p></div>
+        <div class="card"><h3>Self Assessment і MTD for Income Tax</h3><p>Особисті податкові декларації для самозайнятих (self-employed), директорів компаній та орендодавців, а також квартальні звіти до HMRC за Making Tax Digital for Income Tax, обов’язкові з квітня 2026 року.</p><a class="more" href="mtd/index.html">Детальніше →</a></div>
+        <div class="card"><h3>CIS — схема для будівельної галузі</h3><p>Реєстрація в CIS, перевірка субпідрядників (verification), щомісячні звіти CIS і довідки про утримання, повернення утриманого CIS.</p><a class="more" href="cis/index.html">Детальніше →</a></div>
       </div>
     </div>
   </section>
