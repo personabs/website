@@ -161,6 +161,18 @@
     section{padding:52px 0}
   }
 
+  a.brand:hover{text-decoration:none}
+  .more{display:inline-block;margin-top:12px;font-weight:600;font-size:15px}
+  .back{display:inline-block;margin-bottom:18px;font-size:15px;font-weight:600}
+  ul.list{list-style:none;margin:0;padding:0}
+  ul.list li{padding:10px 0 10px 26px;border-top:1px solid var(--line);position:relative;color:var(--text)}
+  ul.list li:first-child{border-top:0}
+  ul.list li::before{content:"";position:absolute;left:4px;top:19px;width:8px;height:8px;border-radius:50%;background:var(--accent)}
+  .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:20px}
+  .ctaband{background:var(--ink);color:#fff;border-radius:14px;padding:32px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+  .ctaband p{font-size:19px;max-width:620px}
+  .ctaband .btn.primary{background:#fff;color:var(--ink)}
+
   .langs a{border:1px solid var(--line);background:#fff;color:var(--muted);font-size:13px;font-weight:600;padding:6px 10px;border-radius:6px}
   .langs a:hover{text-decoration:none;border-color:var(--ink)}
   .langs a[aria-current="page"]{background:var(--ink);border-color:var(--ink);color:#fff}
@@ -170,12 +182,12 @@
 
 <header>
   <div class="wrap bar">
-    <div class="brand">Persona <span>Business Solutions</span> Ltd</div>
+    <a class="brand" href="index.html">Persona <span>Business Solutions</span> Ltd</a>
     <nav class="langs" aria-label="Language">
       <a href="../index.html" hreflang="en" lang="en">EN</a>
       <a href="../ru/index.html" hreflang="ru" lang="ru">RU</a>
       <a href="../uk/index.html" hreflang="uk" lang="uk">UA</a>
-      <a href="../lt/index.html" hreflang="lt" lang="lt" aria-current="page">LT</a>
+      <a href="index.html" hreflang="lt" lang="lt" aria-current="page">LT</a>
       <a href="../ro/index.html" hreflang="ro" lang="ro">RO</a>
     </nav>
   </div>
@@ -198,11 +210,11 @@
       <p class="lead">Viskas, ko reikia savarankiškai dirbančiam asmeniui ar Ltd įmonei, kad JK veikla atitiktų visus reikalavimus.</p>
       <div class="grid">
         <div class="card"><h3>Buhalterinė apskaita</h3><p>Banko operacijų, pardavimo ir pirkimo sąskaitų apskaita bei suderinimas — jūsų skaičiai visada tvarkingi.</p></div>
-        <div class="card"><h3>PVM (VAT)</h3><p>PVM mokėtojo registracija ir ketvirtinės PVM deklaracijos pagal Making Tax Digital, įskaitant statybas (CIS ir atvirkštinį apmokestinimą).</p></div>
+        <div class="card"><h3>PVM (VAT)</h3><p>PVM mokėtojo registracija ir ketvirtinės PVM deklaracijos pagal Making Tax Digital, įskaitant statybas (CIS ir atvirkštinį apmokestinimą).</p><a class="more" href="vat/index.html">Plačiau →</a></div>
         <div class="card"><h3>Darbo užmokestis</h3><p>Mėnesinis darbo užmokesčio skaičiavimas, algalapiai ir RTI ataskaitos (FPS ir EPS) HMRC — su aiškiu nurodymu, kiek sumokėti darbuotojams ir HMRC.</p></div>
         <div class="card"><h3>Metinės ataskaitos ir pelno mokestis</h3><p>Metinės finansinės ataskaitos Companies House ir pelno mokesčio deklaracijos (CT600) Ltd įmonėms.</p></div>
-        <div class="card"><h3>Self Assessment ir MTD for Income Tax</h3><p>Asmeninės mokesčių deklaracijos savarankiškai dirbantiems (self-employed), įmonių direktoriams ir nuomotojams, taip pat ketvirtinės ataskaitos HMRC pagal Making Tax Digital for Income Tax, privalomos nuo 2026 m. balandžio.</p></div>
-        <div class="card"><h3>CIS — statybų sektoriaus schema</h3><p>Registracija CIS, subrangovų patikra (verification), mėnesinės CIS ataskaitos ir išskaitų pažymos, išskaityto CIS susigrąžinimas.</p></div>
+        <div class="card"><h3>Self Assessment ir MTD for Income Tax</h3><p>Asmeninės mokesčių deklaracijos savarankiškai dirbantiems (self-employed), įmonių direktoriams ir nuomotojams, taip pat ketvirtinės ataskaitos HMRC pagal Making Tax Digital for Income Tax, privalomos nuo 2026 m. balandžio.</p><a class="more" href="mtd/index.html">Plačiau →</a></div>
+        <div class="card"><h3>CIS — statybų sektoriaus schema</h3><p>Registracija CIS, subrangovų patikra (verification), mėnesinės CIS ataskaitos ir išskaitų pažymos, išskaityto CIS susigrąžinimas.</p><a class="more" href="cis/index.html">Plačiau →</a></div>
       </div>
     </div>
   </section>
