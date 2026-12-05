@@ -89,6 +89,18 @@
   .contact-grid .card .label{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.6px;color:var(--muted)}
   .contact-grid .card .value{font-size:18px;color:var(--ink);margin-top:6px;word-break:break-word}
 
+  .cform{margin-bottom:28px;display:flex;flex-direction:column;gap:14px;max-width:720px}
+  .cform h3{font-size:20px;color:var(--ink)}
+  .cform label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:var(--muted)}
+  .cform input,.cform textarea{font:inherit;font-size:16px;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:11px 12px;background:#fff;font-weight:400}
+  .cform input:focus,.cform textarea:focus{outline:2px solid var(--accent);outline-offset:1px;border-color:var(--accent)}
+  .cform .row2{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .cform button{align-self:flex-start;border:0;cursor:pointer}
+  .cform button[disabled]{opacity:.6;cursor:default}
+  .cform .hp{display:none}
+  .fstatus{font-size:15px;min-height:1em}
+  .fstatus.ok{color:#1d7a46}.fstatus.err{color:#b42318}
+  @media (max-width:640px){.cform .row2{grid-template-columns:1fr}}
   footer{border-top:1px solid var(--line);padding:32px 0;color:var(--muted);font-size:14px}
 
   @media (max-width:640px){
@@ -138,7 +150,7 @@
       <h1>Making Tax Digital for Income Tax</h1>
       <p>З 6 квітня 2026 року багато самозайнятих (self-employed) і орендодавців зобов’язані вести облік у цифровому вигляді та кожні три місяці надсилати до HMRC квартальний звіт — на додачу до річної декларації. Ми все налаштовуємо й подаємо кожен звіт за вас.</p>
       <div class="cta">
-        <a class="btn primary" href="mailto:info@personabs.co.uk">Написати на email</a>
+        <a class="btn primary" href="#form">Написати нам</a>
       </div>
     </div>
   </div>
@@ -179,7 +191,7 @@
       </div>
       <div class="ctaband" style="margin-top:28px">
         <p>Не впевнені, чи стосується вас MTD? Напишіть нам — перевіримо, що стосується саме вас.</p>
-        <a class="btn primary" href="mailto:info@personabs.co.uk">Написати на email</a>
+        <a class="btn primary" href="#form">Написати нам</a>
       </div>
     </div>
   </section>
@@ -188,9 +200,45 @@
     <div class="wrap">
       <h2>Контакти</h2>
       <p class="lead">Пишіть або телефонуйте — відповімо якнайшвидше.</p>
+
+      <form class="card cform" id="form" action="https://api.web3forms.com/submit" method="POST"
+            data-sending="Надсилаємо…" data-ok="Дякуємо! Повідомлення надіслано. Ми відповімо якнайшвидше." data-err="Не вдалося надіслати повідомлення. Напишіть нам на info@personabs.co.uk.">
+        <h3>Напишіть нам</h3>
+        <input type="hidden" name="access_key" value="56e051cf-e78e-421a-b593-8a7bfac57044">
+        <input type="hidden" name="subject" value="New enquiry from personabs.co.uk (UK)">
+        <input type="hidden" name="from_name" value="personabs.co.uk">
+        <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off">
+        <div class="row2">
+          <label>Ваше ім'я<input type="text" name="name" required autocomplete="name"></label>
+          <label>Ваш email<input type="email" name="email" required autocomplete="email"></label>
+        </div>
+        <label>Телефон (за бажанням)<input type="tel" name="phone" autocomplete="tel"></label>
+        <label>Чим ми можемо допомогти?<textarea name="message" rows="5" required></textarea></label>
+        <button class="btn primary" type="submit">Надіслати</button>
+        <p class="fstatus" role="status" aria-live="polite"></p>
+      </form>
+      <script>
+      (function(){
+        var f=document.getElementById('form'); if(!f) return;
+        f.addEventListener('submit', function(ev){
+          ev.preventDefault();
+          var b=f.querySelector('button'), st=f.querySelector('.fstatus'), lbl=b.textContent;
+          b.disabled=true; b.textContent=f.dataset.sending; st.className='fstatus'; st.textContent='';
+          fetch(f.action,{method:'POST',headers:{'Accept':'application/json'},body:new FormData(f)})
+            .then(function(r){return r.json();})
+            .then(function(j){
+              if(j.success){ f.reset(); st.className='fstatus ok'; st.textContent=f.dataset.ok; }
+              else { st.className='fstatus err'; st.textContent=f.dataset.err; }
+            })
+            .catch(function(){ st.className='fstatus err'; st.textContent=f.dataset.err; })
+            .finally(function(){ b.disabled=false; b.textContent=lbl; });
+        });
+      })();
+      </script>
+
       <div class="contact-grid">
         <div class="card"><div class="label">Email</div>
-          <div class="value"><a href="mailto:info@personabs.co.uk">info@personabs.co.uk</a></div></div>
+          <div class="value">info@personabs.co.uk</div></div>
         <div class="card"><div class="label">Телефон</div>
           <div class="value"><a href="tel:+447888821497">+44 7888 821497</a></div></div>
         <div class="card"><div class="label">WhatsApp / Telegram / Viber</div>
